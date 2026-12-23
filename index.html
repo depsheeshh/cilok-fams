@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CILOK FAMS — Community &amp; Collective (Est. 2025)</title>
+  <meta name="description" content="Cilok Fams — Berawal dari obrolan larut malam dan tawa tanpa jeda. Lebih dari sekadar tongkrongan—ini adalah ruang cerita, solidaritas, dan karya nyata." />
+  <link rel="icon" type="image/jpeg" href="assets/images/cilok-fams-logo.jpg" />
+
+  <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash on page load -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('cilok-fams-theme');
+        if (savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ================= STICKY NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="navbar__brand" aria-label="Cilok Fams Home">
+        <span class="navbar__logo-wrap">
+          <img
+            src="assets/images/cilok-fams-logo.jpg"
+            alt="Logo Cilok Fams"
+            class="navbar__logo"
+            width="40"
+            height="40"
+          />
+        </span>
+        <span class="navbar__title">CILOK FAMS</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navigasi Utama">
+        <a href="#story" class="navbar__link">Story</a>
+        <a href="#squad" class="navbar__link">Squad</a>
+        <a href="#ventures" class="navbar__link">Ventures</a>
+        <a href="#moments" class="navbar__link">Moments</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Ganti ke Dark Mode"
+          title="Ganti Tema"
+        >
+          <!-- Sun Icon (shown in Dark Mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="5"></line>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="5" y2="12"></line>
+            <line x1="19" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+          </svg>
+          <!-- Moon Icon (shown in Light Mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn navbar__hamburger"
+          id="hamburgerBtn"
+          aria-label="Buka Menu Navigasi"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="container mobile-drawer__nav" aria-label="Navigasi Mobile">
+        <a href="#story" class="mobile-drawer__link">01. Story</a>
+        <a href="#squad" class="mobile-drawer__link">02. Squad</a>
+        <a href="#ventures" class="mobile-drawer__link">03. Ventures</a>
+        <a href="#moments" class="mobile-drawer__link">04. Moments</a>
+        <a href="#contact" class="mobile-drawer__link">05. Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="badge badge--accent">
+            <span class="badge__dot" aria-hidden="true"></span>
+            EST. 2025 &bull; COMMUNITY &amp; COLLECTIVE
+          </div>
+
+          <h1 class="hero__title">
+            CILOK<br />
+            <span class="hero__title-highlight">FAMS</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Berawal dari obrolan larut malam dan tawa tanpa jeda. Lebih dari sekadar tongkrongan&mdash;ini adalah ruang cerita, solidaritas, dan karya nyata.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#story" class="btn btn--primary">
+              Kenal Lebih Dekat
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#moments" class="btn btn--secondary">
+              Lihat Momen
+            </a>
+          </div>
+
+          <div class="hero__stats" aria-label="Ringkasan Komunitas">
+            <div class="hero__stat-item">
+              <span class="hero__stat-value">2025</span>
+              <span class="hero__stat-label">TAHUN BERDIRI</span>
+            </div>
+            <div class="hero__stat-item">
+              <span class="hero__stat-value">06+</span>
+              <span class="hero__stat-label">CORE SQUAD</span>
+            </div>
+            <div class="hero__stat-item">
+              <span class="hero__stat-value">100%</span>
+              <span class="hero__stat-label">SOLID VIBES</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__poster">
+            <div class="hero__poster-bar">
+              <span class="hero__poster-tag">OFFICIAL EMBLEM // VOL. 01</span>
+              <span class="hero__poster-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </span>
+            </div>
+            <div class="hero__logo-stage">
+              <div class="hero__logo-frame">
+                <img
+                  src="assets/images/cilok-fams-logo.jpg"
+                  alt="Emblem Resmi Cilok Fams Since 2025"
+                  class="hero__logo-img"
+                />
+              </div>
+            </div>
+            <div class="hero__poster-foot">
+              <span>★ URBAN COLLECTIVE</span>
+              <span>IDN // 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE BANNER ================= -->
+    <div class="marquee" aria-label="Slogan Cilok Fams">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>★ CILOK FAMS ★ SINCE 2025 ★ SOLID TANPA BATAS ★ CREATIVE COLLECTIVE ★ MORE THAN JUST A HANGOUT ★</span>
+          <span>★ CILOK FAMS ★ SINCE 2025 ★ SOLID TANPA BATAS ★ CREATIVE COLLECTIVE ★ MORE THAN JUST A HANGOUT ★</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>★ CILOK FAMS ★ SINCE 2025 ★ SOLID TANPA BATAS ★ CREATIVE COLLECTIVE ★ MORE THAN JUST A HANGOUT ★</span>
+          <span>★ CILOK FAMS ★ SINCE 2025 ★ SOLID TANPA BATAS ★ CREATIVE COLLECTIVE ★ MORE THAN JUST A HANGOUT ★</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= THE STORY (ABOUT) ================= -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story__header reveal">
+          <span class="section-tag">01 // THE STORY</span>
+          <h2 class="section-title">Bukan Sekadar Tongkrongan Biasa</h2>
+          <p class="story__lead">
+            Lahir di tahun 2025 dari sekumpulan kepala dengan satu frekuensi. Awalnya cuma kumpul santai, ngopi, dan lempar ide random sampai tengah malam. Tapi dari obrolan receh itulah lahir solidaritas dan ambisi untuk bikin sesuatu yang lebih besar. Hari ini kami kumpul untuk bersenang-senang, besok kami siap melangkah jadi karya dan bisnis nyata.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <article class="neo-card value-card reveal">
+            <div class="value-card__top">
+              <span class="value-card__num">01</span>
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="value-card__title">Solid Tanpa Batas</h3>
+            <p class="value-card__desc">
+              Susah senang tetap satu meja, saling dukung di setiap langkah.
+            </p>
+          </article>
+
+          <article class="neo-card value-card reveal">
+            <div class="value-card__top">
+              <span class="value-card__num">02</span>
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+            </div>
+            <h3 class="value-card__title">Kreatif &amp; Spontan</h3>
+            <p class="value-card__desc">
+              Ide terbaik sering kali muncul dari obrolan paling random di jam-jam rawan.
+            </p>
+          </article>
+
+          <article class="neo-card value-card reveal">
+            <div class="value-card__top">
+              <span class="value-card__num">03</span>
+              <div class="value-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="value-card__title">Tumbuh Bersama</h3>
+            <p class="value-card__desc">
+              Bukan cuma buang waktu, tapi membangun relasi, skill, dan peluang masa depan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE SQUAD ================= -->
+    <section class="section section--alt" id="squad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">02 // CORE TEAM</span>
+            <h2 class="section-title">The Squad</h2>
+            <p class="section-subtitle">
+              Orang-orang di balik keramaian, wacana, dan rencana besar Cilok Fams.
+            </p>
+          </div>
+          <p class="section-hint">Klik kartu untuk lihat profil &amp; bio lengkap &rarr;</p>
+        </div>
+
+        <div class="squad-grid" id="squadGrid" aria-live="polite">
+          <!-- Dirender dinamis oleh js/main.js dari js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VENTURES & AGENDA ================= -->
+    <section class="section" id="ventures">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">03 // FUTURE &amp; ROADMAP</span>
+            <h2 class="section-title">Ventures &amp; Agenda</h2>
+            <p class="section-subtitle">
+              Dari agenda rutin sampai rencana bisnis dan merch masa depan.
+            </p>
+          </div>
+        </div>
+
+        <div class="ventures-grid" id="venturesGrid">
+          <!-- Dirender dinamis oleh js/main.js dari js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MOMENTS (GALLERY) ================= -->
+    <section class="section section--alt" id="moments">
+      <div class="container">
+        <div class="section-head section-head--gallery reveal">
+          <div>
+            <span class="section-tag">04 // ARCHIVE</span>
+            <h2 class="section-title">Moments</h2>
+            <p class="section-subtitle">
+              Dokumentasi tipis-tipis dari nongkrong santai, event bareng, sampai kejadian random.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="galleryFilters" role="tablist" aria-label="Filter Kategori Momen">
+            <button type="button" class="filter-btn is-active" data-filter="Semua" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="Nongkrong" role="tab" aria-selected="false">Nongkrong</button>
+            <button type="button" class="filter-btn" data-filter="Event" role="tab" aria-selected="false">Event</button>
+            <button type="button" class="filter-btn" data-filter="Random" role="tab" aria-selected="false">Random</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite">
+          <!-- Dirender dinamis oleh js/main.js dari js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BASECAMP & CONTACT ================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__content">
+            <span class="section-tag section-tag--inverted">05 // BASECAMP &amp; COLLAB</span>
+            <h2 class="contact-box__title">
+              Punya ide seru, mau kolaborasi, atau sekadar mau nyapa?
+            </h2>
+            <p class="contact-box__desc">
+              Pintu meja nongkrong kami selalu terbuka untuk obrolan kreatif, proyek bareng, atau sekadar tukar rekomendasi kopi paling enak di kota.
+            </p>
+
+            <div class="contact-box__actions">
+              <a
+                href="https://wa.me/6281234567890?text=Halo%20Cilok%20Fams!%20Mau%20ngobrol%20%2F%20kolaborasi%20nih."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary btn--lg"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Hubungi via WhatsApp
+              </a>
+
+              <div class="social-links">
+                <a
+                  href="https://instagram.com/cilokfams"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Instagram Cilok Fams"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="4" ry="4"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+
+                <a
+                  href="https://tiktok.com/@cilokfams"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="TikTok Cilok Fams"
+                >
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true">
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                  </svg>
+                  <span>TikTok</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-box__stamp" aria-hidden="true">
+            <img src="assets/images/cilok-fams-logo.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2025 Cilok Fams. Built with solid vibes.</p>
+      <a href="#top" class="footer__top-btn">
+        Kembali ke Atas &uarr;
+      </a>
+    </div>
+  </footer>
+
+  <!-- ================= SQUAD MEMBER MODAL ================= -->
+  <div
+    class="modal-backdrop"
+    id="squadModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="squadModalName"
+    hidden
+  >
+    <div class="modal-dialog neo-card">
+      <button type="button" class="modal-close icon-btn" id="squadModalClose" aria-label="Tutup profil anggota">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+
+      <div class="modal-dialog__grid">
+        <div class="modal-dialog__media">
+          <img id="squadModalImg" src="" alt="" />
+        </div>
+        <div class="modal-dialog__body">
+          <span class="modal-dialog__role" id="squadModalRole"></span>
+          <h3 class="modal-dialog__name" id="squadModalName"></h3>
+          <p class="modal-dialog__nick" id="squadModalNick"></p>
+          <blockquote class="modal-dialog__quote" id="squadModalQuote"></blockquote>
+          <p class="modal-dialog__bio" id="squadModalBio"></p>
+          <a
+            id="squadModalIg"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--primary"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="4" ry="4"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span id="squadModalIgText">Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= GALLERY LIGHTBOX ================= -->
+  <div
+    class="modal-backdrop lightbox"
+    id="galleryLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    hidden
+  >
+    <div class="lightbox__content neo-card">
+      <div class="lightbox__bar">
+        <div class="lightbox__meta-badges">
+          <span class="badge badge--accent" id="lightboxCategory"></span>
+          <span class="lightbox__date" id="lightboxDate"></span>
+        </div>
+        <button type="button" class="icon-btn lightbox__close" id="lightboxClose" aria-label="Tutup lightbox">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__stage">
+        <button type="button" class="icon-btn lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Foto sebelumnya">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <img id="lightboxImg" src="" alt="" />
+        <button type="button" class="icon-btn lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Foto berikutnya">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__caption-wrap">
+        <h3 class="lightbox__title" id="lightboxTitle"></h3>
+        <p class="lightbox__caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
