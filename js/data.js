@@ -41,7 +41,7 @@ const CILOK_DATA = {
       quote: 'Kamera selalu siap pas temen lagi nggak sadar.',
       bio: 'Pemegang arsip foto paling berbahaya sekaligus paling estetik di Cilok Fams. Berkat dia, semua momen random terekam rapi buat konten dan kenangan.',
       // instagram: 'https://instagram.com/nadskusuma.cf',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80'
+      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
     },
     {
       id: 'squad-4',
@@ -51,7 +51,7 @@ const CILOK_DATA = {
       quote: 'Nggak ada masalah yang nggak kelar sama kopi dan cilok.',
       bio: 'Otak di balik Visual, Website, dan Inovasi Cilok Fams, juga yang selalu ngingetin soal technicalities.',
       // instagram: 'https://instagram.com/bimamahendra.cf',
-      avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80'
+      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
     },
     {
       id: 'squad-5',
@@ -61,7 +61,7 @@ const CILOK_DATA = {
       quote: 'Jam 8 bahas hal receh, jam 12 bahas masa depan.',
       bio: 'Pendengar paling sabar sekaligus pemantik diskusi paling dalam di jam-jam rawan. Dari curhat kerjaan sampai mimpi bikin usaha bareng, semua mampir ke dia.',
       // instagram: 'https://instagram.com/fajarjay.cf',
-      avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80'
+      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
     },
     {
       id: 'squad-6',
@@ -71,7 +71,7 @@ const CILOK_DATA = {
       quote: 'Nongkrong tetap jalan, bikin karya pantang ketinggalan.',
       bio: 'Punya tangan dingin di balik logo-logo hits Cilok Fams, dari desain kaos sampai stiker community.',
       // instagram: 'https://instagram.com/iqbalramadhan.cf',
-      avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=80'
+      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
     }
   ],
 
