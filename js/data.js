@@ -21,7 +21,7 @@ const CILOK_DATA = {
       quote: 'Gas dulu, urusan pulang belakangan.',
       bio: 'Penggerak utama tiap kali grup chat mulai sepi. Selalu punya rekomendasi warung kopi 24 jam dan jadi orang terakhir yang berdiri dari kursi tongkrongan.',
       // instagram: 'https://instagram.com/rakapratama.cf',
-      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Anwar.jpeg'
     },
     {
       id: 'squad-2',
@@ -31,7 +31,7 @@ const CILOK_DATA = {
       quote: 'Yang penting jadi, masalah telat itu bonus.',
       bio: 'Spesialis mengubah wacana touring dadakan dan agenda dadakan jadi beneran jalan. Punya seribu plan cadangan kalau lokasi awal tutup.',
       // instagram: 'https://instagram.com/dimski.cf',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Djukski.jpeg'
     },
     {
       id: 'squad-3',
@@ -41,7 +41,7 @@ const CILOK_DATA = {
       quote: 'Kamera selalu siap pas temen lagi nggak sadar.',
       bio: 'Pemegang arsip foto paling berbahaya sekaligus paling estetik di Cilok Fams. Berkat dia, semua momen random terekam rapi buat konten dan kenangan.',
       // instagram: 'https://instagram.com/nadskusuma.cf',
-      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Bayu.jpeg'
     },
     {
       id: 'squad-4',
@@ -51,7 +51,7 @@ const CILOK_DATA = {
       quote: 'Nggak ada masalah yang nggak kelar sama kopi dan cilok.',
       bio: 'Otak di balik Visual, Website, dan Inovasi Cilok Fams, juga yang selalu ngingetin soal technicalities.',
       // instagram: 'https://instagram.com/bimamahendra.cf',
-      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Depi.jpeg'
     },
     {
       id: 'squad-5',
@@ -61,7 +61,7 @@ const CILOK_DATA = {
       quote: 'Jam 8 bahas hal receh, jam 12 bahas masa depan.',
       bio: 'Pendengar paling sabar sekaligus pemantik diskusi paling dalam di jam-jam rawan. Dari curhat kerjaan sampai mimpi bikin usaha bareng, semua mampir ke dia.',
       // instagram: 'https://instagram.com/fajarjay.cf',
-      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Arjun.jpeg'
     },
     {
       id: 'squad-6',
@@ -71,7 +71,7 @@ const CILOK_DATA = {
       quote: 'Nongkrong tetap jalan, bikin karya pantang ketinggalan.',
       bio: 'Punya tangan dingin di balik logo-logo hits Cilok Fams, dari desain kaos sampai stiker community.',
       // instagram: 'https://instagram.com/iqbalramadhan.cf',
-      avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80'
+      avatar: 'assets/images/Squad/Rapi.jpeg'
     }
   ],
 
@@ -119,15 +119,15 @@ const CILOK_DATA = {
       title: 'Ngopi Larut Malam Edisi Awal',
       category: 'Nongkrong',
       date: '14 Feb 2025',
-      image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80',
+      image: 'assets/images/Nongki/1.jpeg',
       caption: 'Obrolan santai lepas jam kerja yang berujung lahirnya nama resmi Cilok Fams.'
     },
     {
       id: 'moment-2',
-      title: 'Coffee Run & Brainstorming Merch',
+      title: 'Coffee Nongs & Remi Cards Game',
       category: 'Nongkrong',
       date: '08 Mar 2025',
-      image: 'https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80',
+      image: 'assets/images/Nongki/2.jpeg',
       caption: 'Sketsa kasar logo perdana di atas tisu kafe ditemani es kopi susu literan.'
     },
     {
